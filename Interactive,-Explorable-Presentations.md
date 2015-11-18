@@ -1,0 +1,3 @@
+[Parable of the Paragons](http://ncase.me/polygons/) by [Vi hart](http://vihart.com/) and [Nicky Case](https://www.patreon.com/ncase?ty=h). Cute interactive aimed at explaining how local biases (towards race, for example) create global biases.
+
+[Coming Out Simulator](http://ncase.itch.io/coming-out-simulator-2014) by Nicky Case. Amazing. This is [Affective Computing](http://affect.media.mit.edu/) in action.
