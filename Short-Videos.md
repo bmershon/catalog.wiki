@@ -1,0 +1,3 @@
+[Flying Lotus - Tiny Tortures](https://vimeo.com/54585743) (2012) by [David Lewandowski](http://www.dlew.me/). The [Process video](https://vimeo.com/54551393) shows all the behind-the-scenes Cinema 4D wizardry.
+
+[Box](https://vimeo.com/75260457) by BOT & DOLLY. Large obotic arms and projection mapping. After seeing this video, I applied to work there. I was told to apply again the following year after getting some more robotics courses under my belt. When I checked back, BOT & DOLLY was gone. Acquired by Google. Their sister Company was [Autofuss](https://www.linkedin.com/company/3017332?trk=prof-0-ovw-prev_pos). Notable people involved with the project include [Ian Colon](https://www.linkedin.com/in/iancolon) and [Conor Grebel](https://vimeo.com/52028760).
