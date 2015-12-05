@@ -6,4 +6,4 @@
 
 [A Hollywood Screenwriter](https://nplusonemag.com/issue-23/essays/a-hollywood-screenwriter/) by Kristen Dombek. On the proclivity towards depression that many artistic, political, academic, and literary types tend to exhibit. How to move forward, to laugh at the transience of our despair and, yes, step towards a reasonable form of enlightenment.
 
-(On Proof and Progress in Mathematics](http://arxiv.org/pdf/math/9404236v1.pdf) by William P. Thurston.
+[On Proof and Progress in Mathematics](http://arxiv.org/pdf/math/9404236v1.pdf) by William P. Thurston.
