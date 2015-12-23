@@ -1,3 +1,3 @@
-[Mike Bostock](http://bost.ocks.org/mike/). When Mike Bostock minifies his code, the result is *longer*. In data visualization circles, he is regarded as The Second Coming.
+[Mike Bostock](http://bost.ocks.org/mike/). Creator of D3 (Data-Driven Documents
 
 [Jason Davies](https://www.jasondavies.com/). Collaborator with Mike Bostock. Freelance data visualization wizard.
