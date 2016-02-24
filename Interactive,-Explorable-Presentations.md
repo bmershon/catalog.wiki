@@ -4,4 +4,6 @@
 
 [Bret Victor](http://worrydream.com/#!2/LadderOfAbstraction).
 
+[Mike Bostock](https://bost.ocks.org/mike/selection/). Father of D3.js.
+
 [Keenan Crane](http://www.cs.cmu.edu/~kmcrane/). Conformal Geometry and a sweet-ass website.
