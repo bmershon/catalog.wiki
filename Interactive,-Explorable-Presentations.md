@@ -4,4 +4,4 @@
 
 [Bret Victor](http://worrydream.com/#!2/LadderOfAbstraction).
 
-[Nicky Case](http://ncase.me/)
+[Keenan Crane](http://www.cs.cmu.edu/~kmcrane/). Conformal Geometry and a sweet-ass website.
