@@ -4,4 +4,4 @@
 
 [Bradley G. Munkowitz](http://www.gmunk.com/). Dope.
 
-[David Lewandowski](http://dlew.me/). Those lines and interfaces in Tron. Yeah. He did those.
+[David Lewandowski](http://dlew.me/). Those lines and interfaces in Tron. _Going to the Store._
