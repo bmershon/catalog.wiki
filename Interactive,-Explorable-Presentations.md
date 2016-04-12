@@ -7,3 +7,5 @@
 [Mike Bostock](https://bost.ocks.org/mike/selection/). Father of D3.js.
 
 [Keenan Crane](http://www.cs.cmu.edu/~kmcrane/). Conformal Geometry and a sweet-ass website.
+
+[Circles, Sines, and Signals](http://jackschaedler.github.io/circles-sines-signals/index.html). [@JackSchaedler](https://twitter.com/jackschaedler).
