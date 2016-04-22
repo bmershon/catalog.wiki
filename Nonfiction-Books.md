@@ -27,3 +27,6 @@
 [Consider the Lobster](http://www.amazon.com/Consider-Lobster-Essays-Foster-Wallace/dp/0316013323) by David Foster Wallace. Wallace follows John Mccain on the campaign trail, reporting for Rolling Stone Magazine. A philosophical treatment of consciousness sparked by a concern for the pain lobsters feel when humans happily pitch them into boiling caldrons of water. And other essays.
 
 [Adventures in the Screen Trade](http://www.amazon.com/Adventures-Screen-Trade-Hollywood-Screenwriting/dp/0446391174) by William Goldman. Goldman talks about process, who's who, the mechanics and relations of Hollywood.
+
+
+* [The Road Taken](http://www.amazon.com/gp/product/B01B2LHJU4/ref=dp-kindle-redirect?ie=UTF8&btkr=1) by Henry Petroski.
