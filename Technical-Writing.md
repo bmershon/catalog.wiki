@@ -3,7 +3,7 @@
 
 * [Paul Ford's What is Code?](http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/). It's an interactive article. It's over 38,000 words. I received a certificate at the end. 
 
-* [Ramblings in Real Time](http://www.bluesnews.com/abrash/) by Micheal Abrash. Discussion of the video game Quake's 3D engine, specifically the problem of determining which  polygons need to be drawn, and which are occluded by monsters, walls, and other game world objects.
+* [Ramblings in Real Time](http://www.bluesnews.com/abrash/) by Micheal Abrash.
 
 * [Visualizing Algorithms](http://bost.ocks.org/mike/algorithms/) by Mike Bostock. Great example of an interactive essay. Very much inspired by Bret Victor's (Victorianism?) principals of presentation.
 
