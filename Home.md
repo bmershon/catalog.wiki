@@ -2,4 +2,4 @@
 
 > Whatcha readin'?
 
-Check out books, essays, and talks I've found to be particularly enriching.
+Check out books, essays, and other resources I've found to be particularly enriching.
