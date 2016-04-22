@@ -1,4 +1,4 @@
-* [Chase Jarvis](http://blog.chasejarvis.com/blog/live/) is successful because of his natural creative talent, as well as his business acumen. Beyond the technical skills he teaches in his [youtube videos](https://www.youtube.com/watch?v=Y-6EQo6it7Y), he brings well thought out strategies for folks attempting to pursue any creative endeavor. Perhaps his most important quality is his ability to attract other creative and successful people and promote conversation around creative endeavors.
+* [Chase Jarvis](http://blog.chasejarvis.com/blog/live/).
 
 * [La fille renne](https://www.flickr.com/photos/cecileb). Portraits and some NSFW stuff.
 
