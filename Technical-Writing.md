@@ -1,5 +1,5 @@
 
-* [Magic Ink](http://worrydream.com/MagicInk/) (2006) by Bret Victor. Explores the different types of software we use, and drills down into the unique challenge of designing software whose purpose is to present information to the user. The Importance of context-sensitive information graphics is illustrated through a case study: Bret Victor's widely acclaimed BART widget for tracking train schedules.
+* [Magic Ink](http://worrydream.com/MagicInk/) (2006) by Bret Victor. Explores the different types of software we use.
 
 * [Paul Ford's What is Code?](http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/). It's an interactive article. It's over 38,000 words. I received a certificate at the end. 
 
