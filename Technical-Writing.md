@@ -11,6 +11,6 @@
 
 * [How to Scroll](http://bost.ocks.org/mike/scroll/) by Mike Bostock. A short piece on User Interaction and expected behavior.
 
-* [D3: Data-Driven Documents](http://vis.stanford.edu/papers/d3) by [Michael Bostock](http://bost.ocks.org/mike/), [Vadim Ogievetsky](http://vadim.ogievetsky.com/), [Jeffrey Heer](http://homes.cs.washington.edu/~jheer/). The white paper produced at Stanford. D3.js is brought into the world, and it is beautiful. enter(), update(), exit().
+* [D3: Data-Driven Documents](http://vis.stanford.edu/papers/d3) by [Michael Bostock](http://bost.ocks.org/mike/), [Vadim Ogievetsky](http://vadim.ogievetsky.com/), [Jeffrey Heer](http://homes.cs.washington.edu/~jheer/).
 
 * [What Makes Software Good](https://medium.com/@mbostock/what-makes-software-good-943557f8a488) by Mike Bostock.
