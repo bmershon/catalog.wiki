@@ -1,1 +1,1 @@
-_[Brooks Mershon](http://brooksmershon.com)_
+_[→ Brooks Mershon](http://brooksmershon.com)_
