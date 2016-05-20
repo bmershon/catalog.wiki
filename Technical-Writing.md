@@ -14,3 +14,5 @@
 * [D3: Data-Driven Documents](http://vis.stanford.edu/papers/d3) by [Michael Bostock](http://bost.ocks.org/mike/), [Vadim Ogievetsky](http://vadim.ogievetsky.com/), [Jeffrey Heer](http://homes.cs.washington.edu/~jheer/).
 
 * [What Makes Software Good](https://medium.com/@mbostock/what-makes-software-good-943557f8a488) by Mike Bostock.
+
+* [How Browsers Work: Behind the scenes of modern web browsers](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/#The_rendering_engine)
