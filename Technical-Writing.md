@@ -16,3 +16,5 @@
 * [What Makes Software Good](https://medium.com/@mbostock/what-makes-software-good-943557f8a488) by Mike Bostock.
 
 * [How Browsers Work: Behind the scenes of modern web browsers](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/#The_rendering_engine) by  Tali Garsiel and Paul Irish.
+
+* [The Universal Design Pattern](http://steve-yegge.blogspot.com/2008/10/universal-design-pattern.html) by Steve Yegge.
