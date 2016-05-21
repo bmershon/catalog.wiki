@@ -31,4 +31,4 @@
 
 * [The Road Taken](http://www.amazon.com/gp/product/B01B2LHJU4/ref=dp-kindle-redirect?ie=UTF8&btkr=1) by Henry Petroski.
 
-* [Gödel, Escher, Bach] by Douglas Hofstadter.
+* [Gödel, Escher, Bach](http://www.amazon.com/G%C3%B6del-Escher-Bach-Eternal-Golden/dp/0465026567) by Douglas Hofstadter.
