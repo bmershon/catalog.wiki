@@ -1,5 +1,7 @@
 * [The Autodesk File](https://www.fourmilab.ch/autofile/) (1994) by John Walker.
 
+* [Understanding Comics](http://www.amazon.com/Understanding-Comics-The-Invisible-Art/dp/006097625X/?tag=offsitoftimfe-20) by Scott McCloud.
+
 * [Better](http://www.amazon.com/Better-A-Surgeons-Notes-Performance/dp/0312427654) by Atul Gawande.
 
 * [Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future](http://www.amazon.com/Elon-Musk-SpaceX-Fantastic-Future/dp/0062301233/ref=sr_1_1?s=books&ie=UTF8&qid=1439932673&sr=1-1&keywords=elon+musk) by Ashlee Vance.
