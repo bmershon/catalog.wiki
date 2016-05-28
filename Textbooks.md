@@ -1,0 +1,1 @@
+[Understanding Analysis](http://www.amazon.com/Understanding-Analysis-Undergraduate-Texts-Mathematics/dp/1493927116) by Stephen Abbott. Self-studying real analysis.
