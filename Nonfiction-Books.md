@@ -8,7 +8,6 @@
 
 * [Delerious New York](http://www.amazon.com/Delirious-New-York-Retroactive-Manifesto/dp/1885254008) by Rem Koolhaas.
  ```
-
  @KoolhaasCheer
 
   (•_•)
@@ -22,7 +21,6 @@
   (•_•)
  <)   )>  HAAS
   /    \
-
  ```
 
 * [Consider the Lobster](http://www.amazon.com/Consider-Lobster-Essays-Foster-Wallace/dp/0316013323) by David Foster Wallace.
