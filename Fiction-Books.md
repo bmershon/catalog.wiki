@@ -4,8 +4,8 @@
 
 * [Miss Lonelyhearts](http://www.amazon.com/gp/product/0811220931?psc=1&redirect=true&ref_=ox_sc_act_title_1&smid=ATVPDKIKX0DER) by Nathanael West. This work is referenced in Kristen Dombek's *A Hollywood Screenwriter*.
 
-* The Martian by Andy Weir.
+* [The Martian](https://www.amazon.com/Martian-Andy-Weir/dp/0553418025/ref=sr_1_1?s=books&ie=UTF8&qid=1469159482&sr=1-1&keywords=the+maritan) by Andy Weir.
 
-* Cutting for Stone by Abraham Verghese.
+* [Cutting for Stone](https://www.amazon.com/Cutting-Stone-Abraham-Verghese/dp/0375714367/ref=sr_1_1?s=books&ie=UTF8&qid=1469159499&sr=1-1&keywords=cutting+for+stone) by Abraham Verghese.
 
 * [How to Get Filthy Rich in Rising Asia](https://www.amazon.com/How-Filthy-Rich-Rising-Asia/dp/1594632332) by Mohsin Hamid.
