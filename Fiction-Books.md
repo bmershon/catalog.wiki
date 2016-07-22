@@ -7,3 +7,5 @@
 * The Martian by Andy Weir.
 
 * Cutting for Stone by Abraham Verghese.
+
+* [How to Get Filthy Rich in Rising Asia](https://www.amazon.com/How-Filthy-Rich-Rising-Asia/dp/1594632332) by Mohsin Hamid.
