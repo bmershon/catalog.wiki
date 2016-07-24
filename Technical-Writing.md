@@ -5,7 +5,7 @@
 
 * [Ramblings in Real Time](http://www.bluesnews.com/abrash/) by Micheal Abrash.
 
-* [Visualizing Algorithms](http://bost.ocks.org/mike/algorithms/) by Mike Bostock. Great example of an interactive essay. Very much inspired by Bret Victor's (Victorianism?) principals of presentation.
+* [Visualizing Algorithms](http://bost.ocks.org/mike/algorithms/) by Mike Bostock.
 
 * [How Selections Work](http://bost.ocks.org/mike/selection/) by Mike Bostock. Interactive presentation of an API.
 
