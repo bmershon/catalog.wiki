@@ -34,3 +34,5 @@
 * [Gödel, Escher, Bach](http://www.amazon.com/G%C3%B6del-Escher-Bach-Eternal-Golden/dp/0465026567) by Douglas Hofstadter.
 
 * [My Struggle: Book Five](https://www.amazon.com/My-Struggle-Karl-Ove-Knausgaard/dp/0914671391/ref=sr_1_1?s=books&ie=UTF8&qid=1466187497&sr=1-1&keywords=my+struggle+book+5) by Karl Ove Knausgaard.
+
+* [The Mythical Man Month](https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959/ref=sr_1_1?s=books&ie=UTF8&qid=1471796378&sr=1-1&keywords=mythical+man+month) by Frederick P. Brooks.
