@@ -9,3 +9,5 @@
 * [Cutting for Stone](https://www.amazon.com/Cutting-Stone-Abraham-Verghese/dp/0375714367/ref=sr_1_1?s=books&ie=UTF8&qid=1469159499&sr=1-1&keywords=cutting+for+stone) by Abraham Verghese.
 
 * [How to Get Filthy Rich in Rising Asia](https://www.amazon.com/How-Filthy-Rich-Rising-Asia/dp/1594632332) by Mohsin Hamid.
+
+* [One Flew Over the Cuckoo's Nest](https://www.amazon.com/One-Flew-Over-Cuckoos-Nest/dp/0451163966). Additionally, audio book (Audible, John C. Riley).
