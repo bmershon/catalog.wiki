@@ -14,4 +14,4 @@
 
 * [Tennis, Trigonometry, Tornados](http://harpers.org/wp-content/uploads/HarpersMagazine-1991-12-0000710.pdf) by David Foster Wallace.
 
-* [What can a technologist do about climate change? A Personal View.](http://worrydream.com/ClimateChange/#production)
+* [What can a technologist do about climate change? A Personal View.](http://worrydream.com/ClimateChange/#production) by Bret Victor.
