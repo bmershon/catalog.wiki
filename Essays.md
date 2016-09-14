@@ -13,3 +13,5 @@
 * [A Better Angel](http://www.newyorker.com/magazine/2006/04/03/a-better-angel) by Chris Adrian.
 
 * [Tennis, Trigonometry, Tornados](http://harpers.org/wp-content/uploads/HarpersMagazine-1991-12-0000710.pdf) by David Foster Wallace.
+
+* [What can a technologist do about climate change? A Personal View.](http://worrydream.com/ClimateChange/#production)
