@@ -1,4 +1,4 @@
-- [Understanding Analysis](http://www.amazon.com/Understanding-Analysis-Undergraduate-Texts-Mathematics/dp/1493927116) by Stephen Abbott. Used for self study.
+- [Understanding Analysis](http://www.amazon.com/Understanding-Analysis-Undergraduate-Texts-Mathematics/dp/1493927116) by Stephen Abbott.
 - [Category Theory for the Sciences](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_the_Sciences_(MIT_Press)_Spivak.pdf) by David I. Spivak. ([Old free Version](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_Scientists_(Old%20Version)_Spivak.pdf)).
   - [Reading Guide](http://ocw.mit.edu/courses/mathematics/18-s996-category-theory-for-scientists-spring-2013/readings/) from David Spivak's 2013 MIT OCW offering.
   - [Amazon](https://www.amazon.com/Category-Theory-Sciences-MIT-Press/dp/0262028131).
