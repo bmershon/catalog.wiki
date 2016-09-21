@@ -1,6 +1,4 @@
-Italicized links reference *private* copies of materials which cannot be made public due to copyright laws.
-
-Sorry about that.
+Italicized links reference *private* copies of materials which cannot be made public due to copyright laws. Sorry about that.
 
 ## Analysis
 
