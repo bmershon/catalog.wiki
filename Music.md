@@ -1,4 +1,5 @@
 ## Artists
 
-- Moby
 - Hozier
+- Moby
+- Sam Smith
