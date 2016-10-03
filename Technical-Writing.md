@@ -18,3 +18,5 @@
 * [How Browsers Work: Behind the scenes of modern web browsers](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/#The_rendering_engine) by  Tali Garsiel and Paul Irish.
 
 * [The Universal Design Pattern](http://steve-yegge.blogspot.com/2008/10/universal-design-pattern.html) by Steve Yegge.
+
+* [Abstraction in Technical Computing](https://github.com/JeffBezanson/phdthesis/blob/master/main.pdf) by Jeffery Warner Bezanson (creator of the Julia language).
