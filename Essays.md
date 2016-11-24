@@ -17,3 +17,5 @@
 * [What can a technologist do about climate change? A Personal View.](http://worrydream.com/ClimateChange/#production) by Bret Victor.
 
 * [The Fourth State of Matter](http://www.newyorker.com/magazine/1996/06/24/the-fourth-state-of-matter) by Jo Ann Beard.
+
+* [Where I Slept](http://therumpus.net/2009/04/where-i-slept/) by Stephen Elliott
