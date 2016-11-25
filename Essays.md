@@ -18,4 +18,6 @@
 
 * [The Fourth State of Matter](http://www.newyorker.com/magazine/1996/06/24/the-fourth-state-of-matter) by Jo Ann Beard.
 
+* [Sleeping with Alcohol](https://gist.github.com/bmershon/3c817b974ec3f4568eb08ac6ffebce0a#file-donna_steiner-sleeping_with_alcohol-md) by Donna Steiner.
+
 * [Where I Slept](http://therumpus.net/2009/04/where-i-slept/) by Stephen Elliott
