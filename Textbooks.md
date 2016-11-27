@@ -13,5 +13,5 @@ If I have given you access to these materials, the *links* should work.
   - [Amazon](https://www.amazon.com/Category-Theory-Sciences-MIT-Press/dp/0262028131).
 - [*Category Theory*](https://github.com/bmershon/category-theory/blob/master/reading/awodey-2006-category_theory.pdf) by Steve Awodey.
   - [Amazon](https://www.amazon.com/Category-Theory-Oxford-Logic-Guides/dp/0199237182/ref=sr_1_2?s=books&ie=UTF8&qid=1474175915&sr=1-2&keywords=category+theory).
-- Conceptual Mathematics by William Lawvere and Stephen Schanuel. Really builds categorical thinking from the ground up, with a nod to philosophical implications.
+- Conceptual Mathematics by William Lawvere and Stephen Schanuel. Really builds categorical thinking from the ground up, with a nod to philosophical implications. A bit verbose, but whatever. Still challenging.
   - [Amazon](https://www.amazon.com/Conceptual-Mathematics-First-Introduction-Categories/dp/052171916X).
