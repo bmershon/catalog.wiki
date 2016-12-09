@@ -41,4 +41,4 @@
 
 * [The Mindful Twenty-Something](https://www.amazon.com/Mindful-Twenty-Something-Skills-Handle-Everything-ebook/dp/B01CFGRFJ0) by Holly B. Rogers.
 
-* [Artful Stenences: Syntax as Style](https://www.amazon.com/Artful-Sentences-Syntax-as-Style/dp/0961392185/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1481259844&sr=1-1-catcorr&keywords=artful+sentences) by Verginia Tufte.
+* [Artful Sentences: Syntax as Style](https://www.amazon.com/Artful-Sentences-Syntax-as-Style/dp/0961392185/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1481259844&sr=1-1-catcorr&keywords=artful+sentences) by Virginia Tufte.
