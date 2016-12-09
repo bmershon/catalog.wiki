@@ -38,3 +38,5 @@
 * [The Mythical Man-Month](https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959/ref=sr_1_1?s=books&ie=UTF8&qid=1471796378&sr=1-1&keywords=mythical+man+month) by Frederick P. Brooks.
 
 * [The Selfishness of Others: An Essay on the Fear of Narcissism](https://www.amazon.com/Selfishness-Others-Essay-Fear-Narcissism/dp/0865478236) by Kristen Dombek.
+
+* [The Mindful Twenty-Something](https://www.amazon.com/Mindful-Twenty-Something-Skills-Handle-Everything-ebook/dp/B01CFGRFJ0) by Holly B. Rogers.
