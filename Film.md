@@ -1,9 +1,9 @@
 _Select films._
 
-* Weiner (2016). 
-* Ex Machina (2015).
-* Ink (2009).
-* Biutiful (2010).
-* The Cruise (1998).
-* Moonlight (2016).
-* Manchester by the Sea (2016).
+* Weiner, 2016 
+* Ex Machina, 2015
+* Ink, 2009
+* Biutiful, 2010
+* The Cruise, 1998
+* Moonlight, 2016
+* Manchester by the Sea, 2016
