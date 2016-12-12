@@ -20,3 +20,5 @@
 * [The Universal Design Pattern](http://steve-yegge.blogspot.com/2008/10/universal-design-pattern.html) by Steve Yegge.
 
 * [Abstraction in Technical Computing](https://github.com/JeffBezanson/phdthesis/blob/master/main.pdf) by Jeffery Warner Bezanson (creator of the Julia language).
+
+*[Command-Line Cartography](https://medium.com/@mbostock/command-line-cartography-part-2-c3a82c5c0f3#.quiu1iebk) by Mike Bostock.
