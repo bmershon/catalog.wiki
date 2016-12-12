@@ -6,3 +6,4 @@ _Select films._
 * Biutiful (2010).
 * The Cruise (1998).
 * Moonlight (2016).
+* Manchester by the Sea (2016).
