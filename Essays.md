@@ -21,3 +21,5 @@
 * [Sleeping with Alcohol](https://gist.github.com/bmershon/3c817b974ec3f4568eb08ac6ffebce0a#file-donna_steiner-sleeping_with_alcohol-md) by Donna Steiner.
 
 * [Where I Slept](http://therumpus.net/2009/04/where-i-slept/) by Stephen Elliott
+
+* [Werner](https://www.amazon.com/Tin-House-Graphic-Win-McCormack/dp/0977312755) by Jo Ann Beard.
