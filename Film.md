@@ -7,3 +7,4 @@ _Select films._
 * The Cruise, 1998
 * Moonlight, 2016
 * Manchester by the Sea, 2016
+* La La Land, 2016
