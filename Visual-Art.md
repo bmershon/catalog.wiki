@@ -1,1 +1,2 @@
 - Simon Stålenhag
+- [Joan Cornella](http://joancornella.net/)
