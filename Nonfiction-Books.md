@@ -40,3 +40,5 @@
 * [The Selfishness of Others: An Essay on the Fear of Narcissism](https://www.amazon.com/Selfishness-Others-Essay-Fear-Narcissism/dp/0865478236) by Kristen Dombek.
 
 * [The Mindful Twenty-Something](https://www.amazon.com/Mindful-Twenty-Something-Skills-Handle-Everything-ebook/dp/B01CFGRFJ0) by Holly B. Rogers.
+
+* [Me Talk pretty One Day](https://www.amazon.com/Me-Talk-Pretty-One-Day/dp/0316776963) by David Sedaris.
