@@ -1,2 +1,3 @@
 - Simon Stålenhag
 - [Joan Cornella](http://joancornella.net/)
+- [La Fille Renne](http://lafillerenne.fr/blog/)
