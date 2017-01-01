@@ -1,3 +1,3 @@
-- Simon Stålenhag
-- [Joan Cornella](http://joancornella.net/)
-- [La Fille Renne](http://lafillerenne.fr/blog/)
+- Simon Stålenhag (illustration).
+- [Joan Cornella](http://joancornella.net/) (illustration).
+- [La Fille Renne](http://lafillerenne.fr/blog/) (photography).
