@@ -8,3 +8,4 @@ _Select films._
 * Moonlight, 2016
 * Manchester by the Sea, 2016
 * La La Land, 2016
+* Fences, 2016
