@@ -1,3 +1,4 @@
 - Simon Stålenhag (illustration).
 - [Joan Cornella](http://joancornella.net/) (illustration).
 - [La Fille Renne](http://lafillerenne.fr/blog/) (photography).
+- [Lomokev (Kevin Meredith)](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=lomokev) (photography).
