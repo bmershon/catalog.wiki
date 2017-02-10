@@ -42,3 +42,5 @@
 * [The Mindful Twenty-Something](https://www.amazon.com/Mindful-Twenty-Something-Skills-Handle-Everything-ebook/dp/B01CFGRFJ0) by Holly B. Rogers.
 
 * [Me Talk pretty One Day](https://www.amazon.com/Me-Talk-Pretty-One-Day/dp/0316776963) by David Sedaris.
+
+* [A Life in Parts](https://www.amazon.com/Life-Parts-Bryan-Cranston/dp/1476793859) by Bryan Cranston.
