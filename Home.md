@@ -1,6 +1,6 @@
-_If I sent you a link to this wiki and you have some time to kill, try picking up one of the [essays](https://github.com/bmershon/fieldnotes/wiki/Essays) I've listed. They're all great._
-
 [Books](https://github.com/bmershon/fieldnotes/wiki/Nonfiction-Books), [essays](https://github.com/bmershon/fieldnotes/wiki/Essays), [films](https://github.com/bmershon/fieldnotes/wiki/Film) and [other resources](https://github.com/bmershon/fieldnotes/wiki/Technical-Writing) I have found to be particularly great or enriching.
+
+**If I sent you a link to this wiki and you have some time to kill, try starting with one of the [essays](https://github.com/bmershon/fieldnotes/wiki/Essays) I've listed. Hopefully you'll be tempted to read more of them.**
 
 Entries are usually ordered by appending new materials as I encounter them to an continually growing list on each particular page of this wiki. I especially like to keep track of those materials which do not reside on my bookshelf, so that I may read/watch/listen again, recommend these resources to a friend, and recall where I have been.
 
