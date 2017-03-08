@@ -1,4 +1,4 @@
-If I sent you a link to this wiki and you have some time to kill, try picking up one of the [essays](https://github.com/bmershon/fieldnotes/wiki/Essays) I've listed. They're all great.
+_If I sent you a link to this wiki and you have some time to kill, try picking up one of the [essays](https://github.com/bmershon/fieldnotes/wiki/Essays) I've listed. They're all great._
 
 [Books](https://github.com/bmershon/fieldnotes/wiki/Nonfiction-Books), [essays](https://github.com/bmershon/fieldnotes/wiki/Essays), [films](https://github.com/bmershon/fieldnotes/wiki/Film) and [other resources](https://github.com/bmershon/fieldnotes/wiki/Technical-Writing) I have found to be particularly great or enriching.
 
