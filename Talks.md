@@ -5,3 +5,5 @@
 [The Humane Presentation of Thought](https://vimeo.com/115154289) (2014) by Bret Victor.
 
 [exurb1a YouTube channel](https://twitter.com/Exurb1a?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor).
+
+[Programming Conversations by A9 with Sean Parent](https://www.youtube.com/watch?v=IzNtM038JuI).
