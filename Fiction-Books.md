@@ -11,3 +11,5 @@
 * [How to Get Filthy Rich in Rising Asia](https://www.amazon.com/How-Filthy-Rich-Rising-Asia/dp/1594632332) by Mohsin Hamid.
 
 * [One Flew Over the Cuckoo's Nest](https://www.amazon.com/One-Flew-Over-Cuckoos-Nest/dp/0451163966). Additionally, audio book (Audible, John C. Riley).
+
+* [Grooks](https://www.amazon.com/Grooks-Piet-Hein/dp/0385041403) by Piet Hein.
