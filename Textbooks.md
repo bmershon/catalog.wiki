@@ -17,6 +17,8 @@ Italicized links reference *private* copies of materials which cannot be made pu
 
 * [From Mathematics to Generic Programming](https://www.amazon.com/Mathematics-Generic-Programming-Alexander-Stepanov/dp/0321942043) by Stepanov and Rose.
 
+* [The Little Schemer](https://www.amazon.com/Little-Schemer-Daniel-P-Friedman/dp/0262560992) by Daniel P. Friedman  (Author), Matthias Felleisen (Author), Duane Bibby (Drawings), Gerald J. Sussman (Foreword).
+
 ## Writing
 
 * [Artful Sentences: Syntax as Style](https://www.amazon.com/Artful-Sentences-Syntax-as-Style/dp/0961392185/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1481259844&sr=1-1-catcorr&keywords=artful+sentences) by Virginia Tufte.
