@@ -29,5 +29,3 @@
 * [Me Talk pretty One Day](https://www.amazon.com/Me-Talk-Pretty-One-Day/dp/0316776963) by David Sedaris.
 
 * [A Life in Parts](https://www.amazon.com/Life-Parts-Bryan-Cranston/dp/1476793859) by Bryan Cranston.
-
-* [The Little Schemer](https://www.amazon.com/Little-Schemer-Daniel-P-Friedman/dp/0262560992) by Daniel P. Friedman  (Author), Matthias Felleisen (Author), Duane Bibby (Drawings), Gerald J. Sussman (Foreword).
