@@ -31,3 +31,5 @@
 * [A Life in Parts](https://www.amazon.com/Life-Parts-Bryan-Cranston/dp/1476793859) by Bryan Cranston.
 
 * [Theft by Finding](https://www.amazon.com/Theft-Finding-1977-2002-David-Sedaris/dp/0316154725) by Davis Sedaris.
+
+*[The Strip: Las Vegas and the Architecture of The American Dream](https://www.amazon.com/Strip-Vegas-Architecture-American-Dream/dp/026203574X/) by Stefan Al.
