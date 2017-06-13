@@ -29,3 +29,5 @@
 * [Me Talk pretty One Day](https://www.amazon.com/Me-Talk-Pretty-One-Day/dp/0316776963) by David Sedaris.
 
 * [A Life in Parts](https://www.amazon.com/Life-Parts-Bryan-Cranston/dp/1476793859) by Bryan Cranston.
+
+* [Theft by Finding](https://www.amazon.com/Theft-Finding-1977-2002-David-Sedaris/dp/0316154725) by Davis Sedaris.
