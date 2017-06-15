@@ -1,2 +1,2 @@
 [<img src="https://github.com/bmershon/head-scan/blob/master/img/brooks-bust03.png" alt="Brooks Mershon Bust"
-         width="100%" title="Brooks Mershon (bust)" margin-left=auto />](https://github.com/bmershon/bmershon.github.io/wiki)
+         width="100%" title="Brooks Mershon (bust)" margin-left=auto />](http://brooksmershon.com)
