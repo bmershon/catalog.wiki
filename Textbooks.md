@@ -3,6 +3,7 @@ Italicized links reference *private* copies of materials which cannot be made pu
 ## Aviation
 
 * [Souring Flight Manual (1998)](https://www.amazon.com/gp/product/0884872483).
+* [Tips to Fly By: Thousands of PIC hours' worth of tips and tricks of the trad (2nd Edition)](https://www.amazon.com/gp/product/1560273380/) by Richard L. Collins.
 
 ## Analysis
 
