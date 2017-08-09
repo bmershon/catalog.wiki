@@ -1,13 +1,13 @@
 Italicized links reference *private* copies of materials which cannot be made public due to copyright laws. Sorry about that. If I have given you access to these materials, the *links* should work.
 
+## Analysis
+
+- [Understanding Analysis](http://www.amazon.com/Understanding-Analysis-Undergraduate-Texts-Mathematics/dp/1493927116) by Stephen Abbott.
+
 ## Aviation
 
 * [Souring Flight Manual (1998)](https://www.amazon.com/gp/product/0884872483).
 * [Tips to Fly By: Thousands of PIC hours' worth of tips and tricks of the trad (2nd Edition)](https://www.amazon.com/gp/product/1560273380/) by Richard L. Collins.
-
-## Analysis
-
-- [Understanding Analysis](http://www.amazon.com/Understanding-Analysis-Undergraduate-Texts-Mathematics/dp/1493927116) by Stephen Abbott.
 
 ## Category Theory
 
