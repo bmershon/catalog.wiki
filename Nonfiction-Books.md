@@ -35,3 +35,5 @@
 * [The Strip: Las Vegas and the Architecture of The American Dream](https://www.amazon.com/Strip-Vegas-Architecture-American-Dream/dp/026203574X/) by Stefan Al.
 
 * [Into Thin Air](https://www.amazon.com/Into-Thin-Air-Personal-Disaster/dp/0385494785) by Jon Krakauer.
+
+* [Fate is the Hunter](https://www.amazon.com/Fate-Hunter-Ernest-K-Gann/dp/0671636030) by Ernest K. Gann.
