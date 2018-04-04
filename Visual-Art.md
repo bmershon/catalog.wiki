@@ -3,3 +3,4 @@
 - [La Fille Renne](http://lafillerenne.fr/blog/) (photography)
 - [Lomokev (Kevin Meredith)](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=lomokev) (photography)
 - [Éric Joisel](https://en.wikipedia.org/wiki/%C3%89ric_Joisel) (Origami)
+- [Kelley van Evert](https://github.com/kelleyvanevert)
