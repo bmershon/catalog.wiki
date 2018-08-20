@@ -23,3 +23,5 @@
 * [Where I Slept](http://therumpus.net/2009/04/where-i-slept/) by Stephen Elliott
 
 * [Werner](https://www.amazon.com/Tin-House-Graphic-Win-McCormack/dp/0977312755) by Jo Ann Beard.
+
+* [The Distracted State of the Union](https://nplusonemag.com/online-only/online-only/the-distracted-state-of-the-union/) by Joshua Cohen. 
