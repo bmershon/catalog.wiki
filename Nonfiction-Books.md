@@ -37,3 +37,5 @@
 * [Into Thin Air](https://www.amazon.com/Into-Thin-Air-Personal-Disaster/dp/0385494785) by Jon Krakauer.
 
 * [Fate is the Hunter](https://www.amazon.com/Fate-Hunter-Ernest-K-Gann/dp/0671636030) by Ernest K. Gann.
+
+* [No Visible Horizon: Surviving the World's Most Dangerous Sport](https://www.amazon.com/No-Visible-Horizon-Surviving-Dangerous/dp/0743257901) by Joshua Cooper Ramo.
