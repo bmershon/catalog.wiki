@@ -25,3 +25,5 @@
 * [Werner](https://www.amazon.com/Tin-House-Graphic-Win-McCormack/dp/0977312755) by Jo Ann Beard.
 
 * [The Distracted State of the Union](https://nplusonemag.com/online-only/online-only/the-distracted-state-of-the-union/) by Joshua Cohen. 
+
+* [The Planet Trillaphon](https://quomodocumque.files.wordpress.com/2008/09/wallace-amherst_review-the_planet.pdf) by David Foster Wallace.
