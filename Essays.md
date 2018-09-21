@@ -27,3 +27,5 @@
 * [The Distracted State of the Union](https://nplusonemag.com/online-only/online-only/the-distracted-state-of-the-union/) by Joshua Cohen. 
 
 * [The Planet Trillaphon](https://quomodocumque.files.wordpress.com/2008/09/wallace-amherst_review-the_planet.pdf) by David Foster Wallace.
+
+* [The Last Question](http://www.multivax.com/last_question.html) by Isaac Asimov.
