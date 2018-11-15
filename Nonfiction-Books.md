@@ -40,4 +40,4 @@
 
 * [No Visible Horizon: Surviving the World's Most Dangerous Sport](https://www.amazon.com/No-Visible-Horizon-Surviving-Dangerous/dp/0743257901) by Joshua Cooper Ramo.
 
-* (Zen and the Art of Motorcycle Maintenance)[https://www.amazon.com/Zen-Art-Motorcycle-Maintenance-Inquiry/dp/0060589469] by Robert Pirsig.
+* [Zen and the Art of Motorcycle Maintenance](https://www.amazon.com/Zen-Art-Motorcycle-Maintenance-Inquiry/dp/0060589469) by Robert Pirsig.
